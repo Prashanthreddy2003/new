@@ -1,1 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prashanth Reddy - Java Full Stack Developer portfolio">
+  <title>Prashanth Reddy | Portfolio</title>
+  <style>
+    :root{--bg:#101116;--panel:#1a1c24;--panel2:#20232d;--text:#f3f4f8;--muted:#a6a9b5;--accent:#e6b85c;--line:#30333e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:42px auto;display:grid;grid-template-columns:280px 1fr;gap:24px}
+    aside,.content{background:var(--panel);border:1px solid var(--line);border-radius:18px}
+    aside{padding:28px;height:max-content;position:sticky;top:24px;text-align:center}.avatar{width:112px;height:112px;border-radius:50%;margin:0 auto 15px;background:var(--panel2);border:2px solid var(--accent);display:grid;place-items:center;font-size:34px;font-weight:700;color:var(--accent)}
+    h1{font-size:25px;line-height:1.25;margin:8px 0}.role{color:var(--accent);margin:0 0 20px}.contact{border-top:1px solid var(--line);padding-top:18px;text-align:left}.contact p{margin:10px 0;color:var(--muted)}.contact strong{display:block;color:var(--text);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+    .content{overflow:hidden}.nav{display:flex;justify-content:flex-end;gap:8px;padding:15px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}.nav button{border:0;background:transparent;color:var(--muted);padding:8px 12px;cursor:pointer;border-radius:8px;font-size:14px}.nav button.active,.nav button:hover{background:var(--panel2);color:var(--accent)}
+    main{padding:32px}.page{display:none}.page.active{display:block}h2{font-size:26px;margin:0 0 22px}h2:after{content:"";display:block;width:42px;height:3px;background:var(--accent);margin-top:10px;border-radius:5px}h3{margin:22px 0 10px;font-size:18px}.muted{color:var(--muted)}.intro{font-size:16px;color:#d5d7df}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--panel2);border:1px solid var(--line);padding:18px;border-radius:13px}.card h3{margin:0 0 7px;color:var(--accent)}.taglist{display:flex;flex-wrap:wrap;gap:9px}.tag{background:var(--panel2);border:1px solid var(--line);padding:7px 12px;border-radius:8px;color:#dfe1e8;font-size:13px}
+    .timeline{border-left:2px solid var(--line);padding-left:20px;margin:18px 0}.timeline .entry{position:relative;margin:0 0 22px}.timeline .entry:before{content:"";position:absolute;left:-27px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--accent)}.date{font-size:13px;color:var(--accent)}.project-link{display:inline-block;margin-top:10px;color:var(--accent);border-bottom:1px solid var(--accent)}footer{text-align:center;color:var(--muted);font-size:12px;padding:0 20px 20px}
+    @media(max-width:800px){.wrap{grid-template-columns:1fr;margin:18px auto}aside{position:static}.contact{text-align:center}.nav{justify-content:center}main{padding:23px}}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.nav button{padding:7px 9px;font-size:13px}h1{font-size:22px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <div class="avatar" aria-label="Prashanth Reddy initials">PR</div>
+    <h1>Prashanth Reddy</h1>
+    <p class="role">Java Full Stack Developer</p>
+    <p class="muted">Computer Science Engineering graduate</p>
+    <div class="contact">
+      <p><strong>Location</strong>Andhra Pradesh, India</p>
+      <p><strong>GitHub Project</strong><a href="https://prashanthreddy2003.github.io/Male-fashion/" target="_blank" rel="noopener">Male Fashion Website ↗</a></p>
+      <p><strong>Contact</strong><span class="muted">Email and phone details can be added here.</span></p>
+    </div>
+  </aside>
 
+  <section class="content">
+    <nav class="nav" aria-label="Portfolio navigation">
+      <button class="active" data-page="about">About</button>
+      <button data-page="resume">Resume</button>
+      <button data-page="skills">Skills</button>
+      <button data-page="projects">Projects</button>
+    </nav>
+    <main>
+      <article id="about" class="page active">
+        <h2>About Me</h2>
+        <p class="intro">Hello! I'm Prashanth Reddy, a Computer Science Engineering graduate interested in Java development and building practical web applications.</p>
+        <p class="muted">I have learned core Java and web technologies and am developing my skills in backend development, databases, version control and Linux. I enjoy learning by building projects and improving my problem-solving ability.</p>
+        <h3>Career Objective</h3>
+        <p class="muted">To begin my career as a software engineer, contribute to real-world development work, and continuously grow as a Java full stack developer.</p>
+        <h3>What I Work On</h3>
+        <div class="grid">
+          <div class="card"><h3>Java Development</h3><p class="muted">Core Java, object-oriented programming and Java web technologies.</p></div>
+          <div class="card"><h3>Web Development</h3><p class="muted">Creating responsive web pages with HTML, CSS and JavaScript.</p></div>
+          <div class="card"><h3>Database</h3><p class="muted">Learning SQL and MySQL for storing and managing application data.</p></div>
+          <div class="card"><h3>Developer Tools</h3><p class="muted">Practising Git, GitHub and Linux command-line basics.</p></div>
+        </div>
+      </article>
+
+      <article id="resume" class="page">
+        <h2>Resume</h2>
+        <h3>Education</h3>
+        <div class="timeline">
+          <div class="entry"><div class="date">Bachelor of Technology</div><strong>Computer Science and Engineering</strong><p class="muted">CGPA: 8.29</p></div>
+          <div class="entry"><div class="date">Intermediate / 12th</div><strong>Higher Secondary Education</strong><p class="muted">Percentage: 92.2%</p></div>
+          <div class="entry"><div class="date">10th Standard</div><strong>Secondary Education</strong><p class="muted">CGPA: 10.0</p></div>
+        </div>
+        <h3>Training</h3>
+        <div class="timeline"><div class="entry"><strong>Tap Academy</strong><p class="muted">Java Full Stack Developer training. Practised Java and web development technologies.</p></div></div>
+        <h3>Professional Goal</h3>
+        <p class="muted">Seeking an opportunity to apply my programming fundamentals, learn from experienced teams and contribute to software development projects.</p>
+      </article>
+
+      <article id="skills" class="page">
+        <h2>Technical Skills</h2>
+        <h3>Programming & Backend</h3>
+        <div class="taglist"><span class="tag">Java</span><span class="tag">JDBC</span><span class="tag">J2EE</span><span class="tag">JSP</span><span class="tag">Hibernate</span><span class="tag">Spring Boot (Learning)</span></div>
+        <h3>Frontend</h3>
+        <div class="taglist"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+        <h3>Database & Tools</h3>
+        <div class="taglist"><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Linux / Ubuntu</span></div>
+        <p class="muted" style="margin-top:20px">Skill labels describe technologies studied or currently being practised; they are not proficiency ratings.</p>
+      </article>
+
+      <article id="projects" class="page">
+        <h2>Projects</h2>
+        <div class="card">
+          <h3>Male Fashion Website</h3>
+          <p class="muted">A web project focused on a men's fashion website. Built as a practical project to apply frontend development concepts.</p>
+          <p><strong>Technologies:</strong> HTML, CSS and JavaScript</p>
+          <a class="project-link" href="https://prashanthreddy2003.github.io/Male-fashion/" target="_blank" rel="noopener">View Project on GitHub Pages ↗</a>
+        </div>
+        <h3>Currently Learning</h3>
+        <p class="muted">Spring Boot, MySQL CRUD operations, REST APIs, Linux fundamentals and Git workflows.</p>
+      </article>
+    </main>
+    <footer>© <span id="year"></span> Prashanth Reddy · Personal Portfolio</footer>
+  </section>
+</div>
+<script>
+  const navButtons = document.querySelectorAll('[data-page]');
+  const pages = document.querySelectorAll('.page');
+  navButtons.forEach(button => button.addEventListener('click', () => {
+    navButtons.forEach(item => item.classList.remove('active'));
+    pages.forEach(page => page.classList.remove('active'));
+    button.classList.add('active');
+    document.getElementById(button.dataset.page).classList.add('active');
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
